@@ -32,7 +32,7 @@ Since this is a static website, no build step or package manager is required.
    ```bash
    npx serve .
    ```
-   Then navigate to `http://localhost:3000` in your browser.
+   Then navigate to `(https://mayabazar-pi.vercel.app/)` in your browser.
 
 ## ⚙️ Deployment
 This static website is ready to be deployed directly to GitHub Pages, Vercel, Netlify, or any traditional web host.
